@@ -1,0 +1,104 @@
+{
+  "stable": {
+    "row_raw": {
+      "balanced_accuracy": 0.987638888888889,
+      "ap": 0.9994093441069631,
+      "auc": 0.9994035493827159,
+      "overlap": 232.8,
+      "seen_test_fraction": 1.0,
+      "repeats": 20
+    },
+    "row_content": {
+      "balanced_accuracy": 0.7365277777777778,
+      "ap": 0.7987912720899694,
+      "auc": 0.8095090663580246,
+      "overlap": 232.8,
+      "seen_test_fraction": 1.0,
+      "repeats": 20
+    },
+    "family_raw": {
+      "balanced_accuracy": 0.739513888888889,
+      "ap": 0.8092765744713697,
+      "auc": 0.8166628086419753,
+      "overlap": 0.0,
+      "seen_test_fraction": 0.0,
+      "repeats": 20
+    },
+    "family_content": {
+      "balanced_accuracy": 0.7400694444444443,
+      "ap": 0.8095067782347621,
+      "auc": 0.816852237654321,
+      "overlap": 0.0,
+      "seen_test_fraction": 0.0,
+      "repeats": 20
+    }
+  },
+  "new_vocabulary": {
+    "row_raw": {
+      "balanced_accuracy": 1.0,
+      "ap": 1.0,
+      "auc": 1.0,
+      "overlap": 232.8,
+      "seen_test_fraction": 1.0,
+      "repeats": 20
+    },
+    "row_content": {
+      "balanced_accuracy": 0.49916666666666654,
+      "ap": 0.4967930200440812,
+      "auc": 0.49862152777777763,
+      "overlap": 232.8,
+      "seen_test_fraction": 1.0,
+      "repeats": 20
+    },
+    "family_raw": {
+      "balanced_accuracy": 0.4972916666666668,
+      "ap": 0.49712949146848784,
+      "auc": 0.4963101851851851,
+      "overlap": 0.0,
+      "seen_test_fraction": 0.0,
+      "repeats": 20
+    },
+    "family_content": {
+      "balanced_accuracy": 0.5003472222222223,
+      "ap": 0.49808595825186613,
+      "auc": 0.4967893518518519,
+      "overlap": 0.0,
+      "seen_test_fraction": 0.0,
+      "repeats": 20
+    }
+  },
+  "mixed_vocabulary": {
+    "row_raw": {
+      "balanced_accuracy": 0.9934722222222223,
+      "ap": 0.9998091408100853,
+      "auc": 0.9998101851851852,
+      "overlap": 232.8,
+      "seen_test_fraction": 1.0,
+      "repeats": 20
+    },
+    "row_content": {
+      "balanced_accuracy": 0.6154861111111112,
+      "ap": 0.7033477827683808,
+      "auc": 0.6996545138888889,
+      "overlap": 232.8,
+      "seen_test_fraction": 1.0,
+      "repeats": 20
+    },
+    "family_raw": {
+      "balanced_accuracy": 0.6079166666666667,
+      "ap": 0.697828485771349,
+      "auc": 0.6982247299382716,
+      "overlap": 0.0,
+      "seen_test_fraction": 0.0,
+      "repeats": 20
+    },
+    "family_content": {
+      "balanced_accuracy": 0.6109722222222222,
+      "ap": 0.6980165428596937,
+      "auc": 0.6984963348765432,
+      "overlap": 0.0,
+      "seen_test_fraction": 0.0,
+      "repeats": 20
+    }
+  }
+}
